@@ -148,3 +148,11 @@ ol.toc .nm { font-size: 23px; font-weight: 700; color: var(--ink); }
 .bar .count { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
 .bar .grow { flex: 1; }
 @media (max-width: 560px) { .bar .wide-only { display: none; } .bar { gap: 6px; } }
+
+/* 원 보도·자료 링크 (9주차~) */
+.links { display: flex; flex-wrap: wrap; gap: 8px 12px; margin-top: auto; }
+.links a { font-size: 16px; font-weight: 700; color: var(--accent); text-decoration: none; border: 1.5px solid var(--accent); border-radius: 999px; padding: 4px 14px; background: rgba(255,255,255,.6); }
+.links a:hover { background: var(--accent); color: #fff; }
+.dark .links a { color: var(--accent-soft); border-color: var(--accent-soft); background: transparent; }
+.dark .links a:hover { background: var(--accent-soft); color: #202531; }
+@media print { .links a::after { content: " " attr(href); font-weight: 400; font-size: 12px; } }
